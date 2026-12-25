@@ -1,5 +1,7 @@
 # SimpleAudioEncoder
 
+日本語 | [English](README.en.md)
+
 A lightweight app for lossless audio encoding and metadata editing, currently available for macOS. The macOS version is built with Swift and SwiftUI, with no third-party dependencies.
 
 WAV を ALAC や FLAC に変換したり、DSF を WavPack に圧縮したり、音声ファイルのメタデータを編集したりできるアプリです。
@@ -50,7 +52,7 @@ AI によるメタデータ取得、JSON による編集、独自の FLAC エン
 
 ## インストール / Installation
 
-1. GitHub の **Releases** ページから、最新のアプリ（`.dmg` または `.zip`）をダウンロードします。
+1. GitHub の [Releases ページ](https://github.com/AEAX-Dev/SimpleAudioEncoder/releases/latest) から、最新のアプリ（`.dmg` または `.zip`）をダウンロードします。
 2. `SimpleAudioEncoder.app` を `アプリケーション` フォルダへコピーして起動します。
 
 ---
